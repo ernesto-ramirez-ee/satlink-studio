@@ -1,41 +1,41 @@
 {
-  "fetchedAt": "2026-11-29T20:33:57.432Z",
-  "newestFetchedAt": "2026-11-29T20:33:59.389Z",
+  "fetchedAt": "2026-11-30T08:27:27.817Z",
+  "newestFetchedAt": "2026-11-30T08:27:29.364Z",
   "groups": {
     "stations": {
       "count": 18,
       "file": "stations.json",
-      "fetchedAt": "2026-11-29T20:33:57.432Z"
+      "fetchedAt": "2026-11-30T08:27:27.817Z"
     },
     "weather": {
       "count": 75,
       "file": "weather.json",
-      "fetchedAt": "2026-11-29T20:33:57.586Z"
+      "fetchedAt": "2026-11-30T08:27:28.026Z"
     },
     "gps-ops": {
       "count": 32,
       "file": "gps-ops.json",
-      "fetchedAt": "2026-11-29T20:33:57.748Z"
+      "fetchedAt": "2026-11-30T08:27:28.167Z"
     },
     "iridium-NEXT": {
       "count": 80,
       "file": "iridium-NEXT.json",
-      "fetchedAt": "2026-11-29T20:33:57.936Z"
+      "fetchedAt": "2026-11-30T08:27:28.277Z"
     },
     "geo": {
       "count": 554,
       "file": "geo.json",
-      "fetchedAt": "2026-11-29T20:33:58.071Z"
+      "fetchedAt": "2026-11-30T08:27:28.416Z"
     },
     "amateur": {
       "count": 99,
       "file": "amateur.json",
-      "fetchedAt": "2026-11-29T20:33:58.211Z"
+      "fetchedAt": "2026-11-30T08:27:28.540Z"
     },
     "starlink": {
-      "count": 11183,
+      "count": 11181,
       "file": "starlink.json",
-      "fetchedAt": "2026-11-29T20:33:59.389Z"
+      "fetchedAt": "2026-11-30T08:27:29.364Z"
     }
   }
 }
